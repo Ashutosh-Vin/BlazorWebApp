@@ -1,0 +1,51 @@
+# Build artifacts
+bin/
+obj/
+wwwroot/images/
+# User-specific files
+*.user
+*.suo
+*.userprefs
+*.ide
+
+# Visual Studio temporary files
+.vs/
+*.dbmdl
+*.VC.db
+
+# Rider files
+.idea/
+*.sln.iml
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Publish outputs
+publish/
+wwwroot/lib/
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# Visual Studio Code
+.vscode/
+
+# Blazor / ASP.NET Core
+appsettings.*.json
+
+# Debugger files
+*.vspscc
+*.vssscc

@@ -1,0 +1,7 @@
+<div data-name="@sever.Name" style=color:@(sever.IsOnline ? "green" : "red")>
+    @sever.Name is located in @sever.Location that is @(sever.IsOnline ? "Online" : "Offline")
+</div>
+
+@code{
+    private Server sever = new Server { Id = 1, Name = "Server 1", Location = "New York" };
+}
